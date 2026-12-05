@@ -1,6 +1,6 @@
 {
   "name": "emailoctopus-sdk",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "description": "A simple Node.js SDK for the EmailOctopus API. Manage subscribers, lists, and campaigns with ease.",
   "keywords": [
     "api",
